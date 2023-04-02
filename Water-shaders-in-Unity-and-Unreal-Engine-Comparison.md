@@ -32,6 +32,8 @@ In this test framerate of Unreal Engine is most stable comparing to other other 
 ### Waves frequency comparison
 ![](https://i.imgur.com/AyqSsPo.png)
 
+This test was the hardest for engines to handle comparing to FPS count, Unity fps significantly dropped from 365 to 112 FPS, and Unreal from 145 to 95 FPS.
+
 ## Conclusion
 
 ## Source
