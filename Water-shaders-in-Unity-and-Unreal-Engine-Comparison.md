@@ -5,9 +5,9 @@ Water shaders are a common thing in modern game development since most 3D games 
 Both shaders were made in Unity and Unreal engines Shader Graph tools were provided by them. These tools have lots of differences, although I tried to make both shaders as similar as possible. Both shaders have the same amount of vertices, but different mathematical formulas controlling them.
 
 Tests will be made comparing these variables:
-* WavesHeight
-* Waves frequency
 * Waves speed
+* Waves height
+* Waves frequency
 
 ### Performing tests
 In both engines, Water Shader material got attached to the same plane with 10.000 vertices (19.602 triangles). For Unity Engine, i wrote a script that exports FPS into Excel file every second, and calculates average. For Unreal Engine I just used built-in average FPS counter.
@@ -21,9 +21,14 @@ In both engines, Water Shader material got attached to the same plane with 10.00
 
 ## Comparison
 ### Water speed comparison
-![alo](https://i.imgur.com/16J7heJ.png)
+![](https://i.imgur.com/16J7heJ.png)
+From the beginning, we can see that FPS in engines are not in the same level, although FPS lock is disabled in both engines. I couldn't figure out why Unreal has way much FPS than Unity, but all lighting effects such as ray-tracing, fog, rays and shadows were disabled. For this test in both engines medium water height was chosen, as well as medium frequency. At the maximum speed we can see that FPS didn't dropped, but waves speed is actually very fast.
+
 ### Waves height comparison
 ![](https://i.imgur.com/aPXybCx.png)
+
+In this test framerate of Unreal Engine is most stable comparing to other other tests, but Unity's framerate dropped from 412 to 260 FPS.
+
 ### Waves frequency comparison
 ![](https://i.imgur.com/AyqSsPo.png)
 
