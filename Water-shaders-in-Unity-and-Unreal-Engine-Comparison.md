@@ -18,6 +18,7 @@ In both engines, Water Shader material got attached to the same plane with 10.00
 * CPU: Ryzen 5 3600
 * GPU: Geforce RTX 3060Ti
 * RAM: 16 GB
+* SSD: 512 GB
 
 ## Comparison
 ### Water speed comparison
