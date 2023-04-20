@@ -10,7 +10,7 @@ Tests will be made comparing these variables:
 * Waves frequency
 
 ### Performing tests
-In both engines, Water Shader material got attached to the same plane with 10.000 vertices (19.602 triangles). For Unity Engine, i wrote a script that exports FPS into Excel file every second, and calculates average. For Unreal Engine I just used built-in average FPS counter.
+In both engines, Water Shader material got attached to the same plane with 10.000 vertices (19.602 triangles). For Unity Engine, I wrote a script that exports FPS into Excel file every second, and calculates average. For Unreal Engine I just used built-in average FPS counter, since I couldn't manage how to export data correctly due lack of knowledge of the Unreal Engine.
 
 **Justification**: 
 
@@ -38,7 +38,7 @@ In this test framerate of Unreal Engine is most stable comparing to other other 
 ![](https://i.imgur.com/AyqSsPo.png)
 
 ### Analysis
-This test was the hardest for engines to handle comparing to FPS count, Unity fps significantly dropped from 365 to 112 FPS, and Unreal from 145 to 95 FPS.
+This test was the hardest for engines to handle compared to FPS count. Unity's FPS significantly dropped from 365 to 112, and Unreal's dropped from 145 to 95. We can see that in each test, Unity shows unstable results with high FPS drops, while Unreal Engine is usually more stable. After conducting the tests, I have a feeling that Unreal Engine would be more stable than Unity in other testing conditions.
 
 ## Conclusion
 In conclusion, our comparison of water shader performance in Unity and Unreal Engine showed that both engines have completely different and unexpected test results. However, it is important to remember that both engines have completely different architecture and programming languages. When it comes to handling water rendering and simulation, Unity shows better results, but things may change in other comparisons. Unity Engine showed higher FPS counts in all three tests, while Unreal struggled with FPS drops in some tests. However, it is important to note that the results may vary depending on the specific settings and hardware used. Developers should carefully consider their project needs and resources before choosing which engine to use. Overall, both Unity and Unreal Engine provide powerful tools with lots of possibilities for creating realistic water effects in 3D games.
