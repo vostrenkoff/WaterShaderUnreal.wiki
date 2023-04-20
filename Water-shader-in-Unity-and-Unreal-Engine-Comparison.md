@@ -12,7 +12,8 @@ Tests will be made comparing these variables:
 ### Performing tests
 In both engines, Water Shader material got attached to the same plane with 10.000 vertices (19.602 triangles). For Unity Engine, I wrote a script that exports FPS into Excel file every second, and calculates average. For Unreal Engine I just used built-in average FPS counter, since I couldn't manage how to export data correctly due lack of knowledge of the Unreal Engine.
 
-**Justification**: 
+### Justification
+I decided to compare Unity and Unreal Engine performace using water shader, because I already have a water shader made by myself a while ago for Personal Portfolio course, so decided to create Unreal shader as similar as possible to improve my Unreal knowledge and make performance test.
 
 **Evaluation proposal**: Performance comparison of water shader in Unity and Unreal engines.
 ### Technical specs.
