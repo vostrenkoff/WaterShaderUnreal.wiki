@@ -2,7 +2,7 @@
 ## Description
 Water shaders are a common thing in modern game development since most 3D games contain oceans, lakes, rivers etc. Unity and Unreal Engine are two of the most popular game engines that developers use to create games with water elements. In this comparison, we will explore and evaluate the water shader performance of Unity and Unreal Engine. We will take a closer look at their features, capabilities, and limitations, and provide an analysis of how each engine handles water rendering and simulation.
 
-Both shaders were made in Unity and Unreal engines Shader Graph tools were provided by them. These tools have lots of differences, although I tried to make both shaders as similar as possible. Both shaders have the same amount of vertices, but different mathematical formulas controlling them.
+Both shaders were made in Unity and Unreal engines Shader Graph tools were provided by them. These tools have lots of differences, although I tried to make both shaders as similar as possible. Both shaders have the same amount of vertices, but different mathematical formulas controlling them. Unreal shader was made using lots of different tutorials on YouTube, they are specified in Source section.
 
 Tests will be made comparing these variables:
 * Waves speed
