@@ -44,7 +44,7 @@ In conclusion, our comparison of water shader performance in Unity and Unreal En
 ### Analysis
 In this test, I implemented refraction into the water shader in Unity and created four planes with a total of 16.8 million vertices in the scene. As anticipated, with refraction turned off, the average frame rate was 47.2 frames per second. However, upon further observation during the continued test, it is evident that the FPS count remains the same regardless of whether downsampling is disabled or set to 4x downsampling.
 
-### Conclusion
+## Conclusion
 After analyzing the tests I have conducted, it appears that there are several reasons why downsampling does not have a significant impact on FPS. One of the main reasons could be that the GPU in my laptop is powerful enough to handle refraction rendering without difficulties. Another factor to consider is the implementation method of the refraction shader, which may not impose a heavy workload on any GPU. To obtain more accurate testing results, I would use more advanced and complex refraction shaders.
 
 ## Source
