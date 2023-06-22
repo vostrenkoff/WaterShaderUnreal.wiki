@@ -6,7 +6,7 @@ Let's discuss differences between engines. Unity is known for its ease of use an
 
 Both shaders were made in Unity and Unreal engines Shader Graph tools were provided by them. These tools have lots of differences, although I tried to make both shaders as similar as possible. During tests both shaders will have the same amount of vertices, but different mathematical formulas controlling them. Unreal shader was made using lots of different tutorials on YouTube, they are specified in Source section.
 
-Tests will be made comparing these approximate numbers of vertices:
+Tests will be conducted to compare the performance using these different approximate numbers of vertices:
 
 `16 | 22k | 71k | 269k | 1.1m | 4.2m | 16.8m`
 (k = 1.000, m = 1.000.000)
