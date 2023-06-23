@@ -47,6 +47,8 @@ In this test, I implemented refraction into the water shader in Unity and create
 ## Conclusion
 After analyzing the tests I have conducted, it appears that there are several reasons why downsampling does not have a significant impact on FPS. One of the main reasons could be that the GPU in my laptop is powerful enough to handle refraction rendering without difficulties. Another factor to consider is the implementation method of the refraction shader, which may not impose a heavy workload on any GPU. To obtain more accurate testing results, I would use more advanced and complex refraction shaders.
 
+Important note: Test results may vary when using different systems or hardware. Additionally, the results can be influenced by background system processes.
+
 ## Source
 * https://youtu.be/QAH1Kep3zRM
 * https://youtu.be/Vg0L9aCRWPE
